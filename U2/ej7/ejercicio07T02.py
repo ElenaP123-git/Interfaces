@@ -15,7 +15,7 @@ class VentanaSelectorTecnologia(QMainWindow):
         self.combo = QComboBox()
         self.combo.addItem("Python", "py")
         self.combo.addItem("Java", "java")
-        self.combo.addItem("JavaScript", "js")
+        self.combo.addItem("JavaScript", "js")     
         self.combo.addItem("Kotlin", "kt")
         self.combo.addItem("C++", "cpp")
 

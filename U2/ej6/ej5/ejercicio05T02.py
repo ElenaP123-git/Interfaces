@@ -31,8 +31,14 @@ class VentanaEditorNotas(QMainWindow):
         palabras = texto.split()
         num_palabras = len(palabras)
 
-        # Actualiza automáticamente el título de la ventana
-        titulo = "Editor de notas — " + num_caracteres + " caracteres (" + num_palabras + " palabras)"
+        # Convertimos los enteros a str para poder concatenarlos con +
+        titulo = (
+            "Editor de notas — "
+            + str(num_caracteres)
+            + " caracteres ("
+            + str(num_palabras)
+            + " palabras)"
+        )
         self.setWindowTitle(titulo)
 
 
